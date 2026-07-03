@@ -2,6 +2,8 @@
 
 一个纯前端、本地优先的高考志愿组排序工具。核心规则是：一个“院校专业组”就是一条志愿，也是唯一可拖动、可新增、可移除的对象；不会按院校整体排序，也不会把组内专业拆成多条志愿。
 
+在线体验：[https://college-application-preference-website-d3gq3tnu4e07bcf1e.webapps.tcloudbase.com/](https://college-application-preference-website-d3gq3tnu4e07bcf1e.webapps.tcloudbase.com/)
+
 ## 适合谁使用
 
 - 想把 Markdown 或夸克 Excel 导出的志愿组整理成冲 / 稳 / 保顺序的人。

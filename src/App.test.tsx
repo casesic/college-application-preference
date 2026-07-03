@@ -73,6 +73,8 @@ describe("App", () => {
     expect(screen.getByText("导入 Markdown")).toBeInTheDocument();
     expect(screen.getByText("导入夸克 Excel")).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "新建空白志愿表" })).toBeInTheDocument();
+    expect(screen.getByText("等待导入志愿表")).toBeInTheDocument();
+    expect(screen.queryByText("已载入默认志愿表")).not.toBeInTheDocument();
     expect(screen.queryByLabelText("志愿目录")).not.toBeInTheDocument();
     expect(screen.queryByText("示例大学 A")).not.toBeInTheDocument();
     expect(screen.queryByRole("table")).not.toBeInTheDocument();

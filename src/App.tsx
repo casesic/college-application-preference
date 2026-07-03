@@ -314,7 +314,7 @@ export default function App() {
   const [state, dispatch] = useReducer(reducer, initialState);
   const persistedSaverRef = useRef(createDebouncedPersistedStateSaver(350));
   const [activeHighlight, setActiveHighlight] = useState<string>();
-  const [statusMessage, setStatusMessage] = useState("已载入默认志愿表");
+  const [statusMessage, setStatusMessage] = useState("等待导入志愿表");
   const [manualForm, setManualForm] = useState<ManualFormState | undefined>();
   const [editForm, setEditForm] = useState<EditFormState | undefined>();
   const [pendingExcel, setPendingExcel] = useState<PendingExcelImport | undefined>();
